@@ -24,15 +24,16 @@ const projects: IProjectItem[] = [
     tags: ["Java", "JDBC", "Database", "Team Project"],
   },
   {
-    id: "expense-tracker-web-app",
-    title: "Expense Tracker Web App",
+    id: "skill-swap",
+    title: "Skill Swap",
     description:
-      "A client-side Expense Tracker built using Vanilla JavaScript, HTML, and CSS. Features add, edit, and delete functionality for daily expenses with localStorage persistence and category-wise filtering.",
-    icon: "/skills/javascript.svg",
+      "A full-stack Skill Exchange Platform built with MERN Stack where users can list their skills and request to swap with others. Features user authentication, skill listings, swap requests, and real-time notifications.",
+    icon: "/skills/react.svg",
     repoType: RepoType.Public,
     projectType: ProjectType.Personal,
-    githubUrl: "#",
-    tags: ["JavaScript", "HTML", "CSS", "LocalStorage"],
+    githubUrl: "https://github.com/payal-meena/SwapSkill",
+    url: "https://swap-skill-topaz.vercel.app/",
+    tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
   },
 ];
 export default projects;
