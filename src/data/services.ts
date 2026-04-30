@@ -2,21 +2,6 @@ import { IServiceItem } from "@/types";
 
 const services: IServiceItem[] = [
   {
-    id: 1,
-    title: "Mobile App Development",
-    icons: [
-      "/skills/socket-io.png",
-      "/skills/dart.svg",
-      "/skills/flutter.svg",
-      "/skills/getx.png",
-      "/skills/firebase.svg",
-    ],
-    shortDescription:
-      "I create engaging mobile applications for your audience.",
-    description:
-      "I create captivating mobile apps from concept to deployment for iOS and Android. Using cutting-edge technologies, I ensure seamless performance, intuitive interfaces, and robust functionality that align with your business goals. Enjoy a flawless user experience and outstanding results.",
-  },
-  {
     id: 2,
     title: "Web Development",
     icons: [
@@ -45,21 +30,6 @@ const services: IServiceItem[] = [
       "I enhance digital applications with robust, scalable backend infrastructures. I develop efficient database structures, APIs, and configure servers for optimal performance, security, and scalability, ensuring your applications handle high traffic and complex data management seamlessly. Rely on strong backend solutions.",
   },
   {
-    id: 4,
-    title: "Product Strategy",
-    icons: [
-      "/skills/git.svg",
-      "/images/collaboration.png",
-      "/images/logical-thinking.png",
-      "/images/analytical-skills.png",
-      "/skills/ubuntu.png",
-    ],
-    shortDescription:
-      "I define goals, target audiences, and roadmap for success.",
-    description:
-      "I collaborate to define clear goals, target audiences, and a success roadmap. My expertise in product ideation and market analysis ensures your product meets user needs and aligns with your business strategy for long-term growth and full potential realization. Drive your product's success with strategic planning.",
-  },
-  {
     id: 5,
     title: "DevOps",
     icons: [
@@ -69,9 +39,9 @@ const services: IServiceItem[] = [
       "/skills/jenkins.svg",
       "/skills/terraform.svg",
     ],
-    shortDescription: "I streamline development and operations processes.",
+    shortDescription: "I handle deployment and basic DevOps for smooth delivery.",
     description:
-      "I streamline development and operations processes through effective DevOps practices. I implement continuous integration and deployment pipelines, manage cloud infrastructure, and use containerization to ensure efficient, reliable, and scalable software delivery. Improve your workflow with DevOps solutions.",
+      "I handle application deployment and basic DevOps practices to ensure smooth and reliable delivery. I use platforms like Vercel, Netlify, and Render for hosting, and manage environment configurations and version control using Git and GitHub.",
   },
   {
     id: 6,

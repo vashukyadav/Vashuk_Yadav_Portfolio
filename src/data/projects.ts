@@ -9,7 +9,7 @@ const projects: IProjectItem[] = [
     icon: "/skills/react.svg",
     repoType: RepoType.Public,
     projectType: ProjectType.Personal,
-    githubUrl: "#",
+    githubUrl: "https://github.com/vashukyadav/EVENT_MANAGMENT_SYSTEM",
     tags: ["React.js", "Node.js", "Express.js", "MongoDB", "JWT"],
   },
   {
